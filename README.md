@@ -4,7 +4,7 @@
        width="200">
 </p>
 
-<h1 align="center">SamadhanPoint 2.0</h1>
+<h1 align="center">SamadhanPoint</h1>
 
 <p align="center">
   <b>Turning Concerns into Solutions.</b><br>
