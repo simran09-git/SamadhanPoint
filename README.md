@@ -1,5 +1,16 @@
 ```markdown
-# 🏛️ SamadhanPoint
+# <p align="center">
+  <img src="backend/src/main/resources/static/assets/samadhanpoint-logo.png"
+       alt="SamadhanPoint Logo"
+       width="200">
+</p>
+
+<h1 align="center">SamadhanPoint 2.0</h1>
+
+<p align="center">
+  <b>Turning Concerns into Solutions.</b><br>
+  A Smart AI-Assisted Civic Grievance Management System
+</p> SamadhanPoint
 ### Turning Concerns into Solutions.
 **AI-Assisted Multilingual Citizen Grievance Management System**
 
