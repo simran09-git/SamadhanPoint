@@ -23,7 +23,7 @@
 
 ## About the Project
 
-**SamadhanPoint 2.0** is an AI-assisted civic grievance management platform designed to make the process of reporting, tracking, and resolving public complaints easier, faster, and more transparent.
+**SamadhanPoint** is an AI-assisted civic grievance management platform designed to make the process of reporting, tracking, and resolving public complaints easier, faster, and more transparent.
 
 Citizens can submit complaints related to public issues, while administrators and government departments can manage, assign, monitor, and resolve those complaints through a centralized platform.
 
